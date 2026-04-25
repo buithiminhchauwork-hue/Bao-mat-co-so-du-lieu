@@ -1,0 +1,538 @@
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe.config
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.pdb
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Oracle.ManagedDataAccess.dll
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.dll
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.dll
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.dll
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.dll
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.dll
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.dll
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.dll
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.xml
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.xml
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.xml
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.xml
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.xml
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.xml
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.xml
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.AssemblyReference.cache
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Form1.resources
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Properties.Resources.resources
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Login.resources
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main.resources
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Register.resources
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.GenerateResource.cache
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.CoreCompileInputs.cache
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.Up2Date
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.pdb
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_KhachHang.resources
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_NCC.resources
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_Sach.resources
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe.config
+D:\Tài liệu học tập\Bảo Mật Cơ sở dữ liệu_Oracle\Đồ Án\Demo_L2\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\BouncyCastle.Crypto.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe.config
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.pdb
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\BouncyCastle.Crypto.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Oracle.ManagedDataAccess.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.dll
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.xml
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.xml
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.xml
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.xml
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.xml
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.xml
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.xml
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.AssemblyReference.cache
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Form1.resources
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Properties.Resources.resources
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Login.resources
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main.resources
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Register.resources
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_KhachHang.resources
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_NCC.resources
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_Sach.resources
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.GenerateResource.cache
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.CoreCompileInputs.cache
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.Up2Date
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.pdb
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Tuan 05\keys\private_key.pem
+D:\BMCSDL\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Tuan 05\keys\public_key.pem
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Tuan 05\keys\private_key.pem
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Tuan 05\keys\public_key.pem
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe.config
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.pdb
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.dll
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.xml
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.xml
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.xml
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.xml
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.xml
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.AssemblyReference.cache
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe.config
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Form1.resources
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Properties.Resources.resources
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Login.resources
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main.resources
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Register.resources
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_KhachHang.resources
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_NCC.resources
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_Sach.resources
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.GenerateResource.cache
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.Up2Date
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe
+C:\Users\DELL\Downloads\Đồ Án Báo Cáo\Đồ Án Báo Cáo\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.pdb
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe.config
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.pdb
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\BouncyCastle.Crypto.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Oracle.ManagedDataAccess.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.dll
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.xml
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.xml
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.xml
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.xml
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.xml
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.xml
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.xml
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.AssemblyReference.cache
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Form1.resources
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Properties.Resources.resources
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Login.resources
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main.resources
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Register.resources
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_KhachHang.resources
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_NCC.resources
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_Sach.resources
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.GenerateResource.cache
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.CoreCompileInputs.cache
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.Up2Date
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe
+D:\BMCSDL\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.pdb
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe.config
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.pdb
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\BouncyCastle.Crypto.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Oracle.ManagedDataAccess.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.AssemblyReference.cache
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Form1.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Properties.Resources.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Login.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Register.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_KhachHang.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_NCC.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_Sach.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.GenerateResource.cache
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.CoreCompileInputs.cache
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.Up2Date
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.pdb
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.AnhChinh.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_NguoiDung.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe.config
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.pdb
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\BouncyCastle.Crypto.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Oracle.ManagedDataAccess.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.dll
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.xml
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.AssemblyReference.cache
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Properties.Resources.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.AnhChinh.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Register.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_KhachHang.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_NCC.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_Sach.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_HoaDon.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_NguoiDung.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.GenerateResource.cache
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.CoreCompileInputs.cache
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.Up2Date
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.pdb
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_08.Form_SessionInfo.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main_Oracle.resources
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe.config
+D:\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.UserSession.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe.config
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.pdb
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\BouncyCastle.Crypto.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Oracle.ManagedDataAccess.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.dll
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.xml
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.xml
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.xml
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.xml
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.xml
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.xml
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.xml
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.AssemblyReference.cache
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Properties.Resources.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.AnhChinh.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.UserSession.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main_Oracle.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Register.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_KhachHang.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_NCC.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_Sach.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_HoaDon.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_NguoiDung.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_08.Form_SessionInfo.resources
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.GenerateResource.cache
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.CoreCompileInputs.cache
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.Up2Date
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.pdb
+D:\BMCSDL\Tuan 10\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_13___14.Form_AuditLog.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe.config
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.pdb
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.dll
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.xml
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.xml
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.xml
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.xml
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.xml
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Properties.Resources.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.AnhChinh.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main_Oracle.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Register.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_KhachHang.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_NCC.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_Sach.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_HoaDon.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_NguoiDung.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_08.Form_SessionInfo.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_13___14.Form_AuditLog.resources
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.GenerateResource.cache
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.Up2Date
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.pdb
+C:\Users\Administrator\Downloads\Đồ Án Báo Cáo_QLBS\Đồ Án Báo Cáo_QLBS\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Login.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe.config
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.pdb
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\BouncyCastle.Crypto.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Oracle.ManagedDataAccess.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.AssemblyReference.cache
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Properties.Resources.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.AnhChinh.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Login.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main_Oracle.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Register.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_KhachHang.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_NCC.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_Sach.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_HoaDon.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_NguoiDung.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_08.Form_SessionInfo.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_13___14.Form_AuditLog.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.GenerateResource.cache
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.CoreCompileInputs.cache
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.Up2Date
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.pdb
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe.config
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe.config
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.pdb
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\BouncyCastle.Crypto.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Oracle.ManagedDataAccess.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.dll
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.xml
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.AssemblyReference.cache
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe.config
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Properties.Resources.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.AnhChinh.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Login.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main_Oracle.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Register.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_KhachHang.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_NCC.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_Sach.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_HoaDon.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_NguoiDung.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_08.Form_SessionInfo.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_13___14.Form_AuditLog.resources
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.GenerateResource.cache
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.CoreCompileInputs.cache
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.Up2Date
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe
+E:\Đồ Án Báo Cáo_QLBS\Chau\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.pdb
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe.config
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.pdb
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.dll
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.xml
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.xml
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.xml
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.xml
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.xml
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.AssemblyReference.cache
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Properties.Resources.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.AnhChinh.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Login.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main_Oracle.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Register.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_KhachHang.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_NCC.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_Sach.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_HoaDon.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_NguoiDung.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_08.Form_SessionInfo.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_13___14.Form_AuditLog.resources
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.GenerateResource.cache
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.CoreCompileInputs.cache
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.Up2Date
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe
+C:\Users\LAPTOP\Downloads\BMCSDL_DOAN_Chau\BMCSDL_DOAN_Chau\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.pdb
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe.config
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.exe
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\DEMO_QLBS_.pdb
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\BouncyCastle.Crypto.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Oracle.ManagedDataAccess.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.dll
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Buffers.xml
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Formats.Asn1.xml
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Memory.xml
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Numerics.Vectors.xml
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Encodings.Web.xml
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Text.Json.xml
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\bin\Debug\System.ValueTuple.xml
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.AssemblyReference.cache
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe.config
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Properties.Resources.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.AnhChinh.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Login.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Main_Oracle.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_04.Form_Register.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_KhachHang.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_NCC.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_05.Form_Sach.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_HoaDon.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_07.Form_NguoiDung.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_08.Form_SessionInfo.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.Tuan_13___14.Form_AuditLog.resources
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.GenerateResource.cache
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.CoreCompileInputs.cache
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.csproj.Up2Date
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.exe
+E:\Đồ Án Báo Cáo_QLBS\Nhi\BMCSDL_DOAN_Final\BMCSDL_DOAN_Final\DEMO_QLBS_\DEMO_QLBS_\DEMO_QLBS_\obj\Debug\DEMO_QLBS_.pdb
